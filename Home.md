@@ -1,0 +1,2 @@
+#Leikjaforritun
+## verkefni 1
